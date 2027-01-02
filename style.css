@@ -1,6 +1,16 @@
+*
+{
+    font-family: 'Times New Roman', Times, serif;
+    
+}
 h1
 {
-    color:red;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    color:rgb(0, 0, 0);
+    text-align: center;
+    border-radius: 15px;
 }
 p 
 {
@@ -8,13 +18,29 @@ color:black;
 }
 body
 {
-    background-color:cornflowerblue;
+    background-color:rgb(206, 246, 250);
 }
-button{
+
+button
+{
     color:black;
     background-color: white;
+    border-radius: 0%;
+  text-transform: capitalize;
+  border-width: 3px;
+  border-style: double;
+  border-color: black;
+  
+
+
 }
-p{
+
+p
+{
     text-align: left;
 }
-h3{text-decoration: underline;}
+
+h3
+{
+    text-decoration: underline;
+}
